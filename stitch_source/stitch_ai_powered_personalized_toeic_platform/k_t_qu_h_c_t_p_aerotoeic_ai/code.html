@@ -1,0 +1,452 @@
+<!DOCTYPE html><html class="light" lang="vi"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AeroTOEIC AI - Kết quả của tôi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#6ddd81",
+                        "on-secondary-fixed": "#002108",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb77b",
+                        "on-error": "#ffffff",
+                        "surface": "#f7f9ff",
+                        "on-primary-fixed-variant": "#004493",
+                        "on-primary-container": "#ffffff",
+                        "surface-container-high": "#e5e8ee",
+                        "on-surface": "#181c20",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#b36200",
+                        "surface-variant": "#dfe3e8",
+                        "surface-container": "#ebeef4",
+                        "secondary-container": "#86f898",
+                        "on-tertiary-fixed": "#2e1500",
+                        "secondary": "#006e2c",
+                        "on-background": "#181c20",
+                        "surface-container-low": "#f1f4fa",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c1c6d6",
+                        "outline": "#727785",
+                        "on-surface-variant": "#414754",
+                        "secondary-fixed": "#89fa9b",
+                        "on-tertiary-container": "#ffffff",
+                        "surface-dim": "#d7dae0",
+                        "inverse-on-surface": "#eef1f7",
+                        "inverse-surface": "#2d3135",
+                        "on-primary": "#ffffff",
+                        "primary-fixed-dim": "#adc7ff",
+                        "primary": "#005bbf",
+                        "tertiary": "#8f4d00",
+                        "surface-tint": "#005bc0",
+                        "on-tertiary-fixed-variant": "#6d3a00",
+                        "background": "#f7f9ff",
+                        "inverse-primary": "#adc7ff",
+                        "primary-fixed": "#d8e2ff",
+                        "surface-container-highest": "#dfe3e8",
+                        "on-primary-fixed": "#001a41",
+                        "on-secondary-fixed-variant": "#005320",
+                        "on-secondary-container": "#00722f",
+                        "primary-container": "#1a73e8",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-bright": "#f7f9ff",
+                        "tertiary-fixed": "#ffdcc2",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "40px",
+                        "container-max-width": "1280px",
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .chart-bar { transition: height 1s ease-out; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(218, 220, 224, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface flex min-h-screen overflow-x-hidden">
+<!-- SideNavBar (Desktop) -->
+<nav class="hidden md:flex flex-col h-screen p-unit gap-2 w-64 bg-surface-container-low border-r border-outline-variant fixed left-0 top-0 z-40">
+<div class="flex items-center gap-3 px-4 py-6">
+<div class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<div>
+<h1 class="text-headline-md font-bold text-primary leading-tight">AeroTOEIC AI</h1>
+<p class="text-label-sm text-on-surface-variant">Lộ trình cá nhân hóa</p>
+</div>
+</div>
+<div class="flex flex-col gap-1 mt-4 px-2">
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-variant rounded-full transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-md">Bảng điều khiển</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-variant rounded-full transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="quiz">quiz</span>
+<span class="font-label-md">Trung tâm thi</span>
+</a>
+<!-- Active State: Kế quả -->
+<a class="flex items-center gap-3 px-4 py-3 bg-primary-container text-on-primary-container rounded-full transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="analytics" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-label-md font-bold">Kết quả</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-variant rounded-full transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md">Hồ sơ</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-variant rounded-full transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-md">Cài đặt</span>
+</a>
+</div>
+<div class="mt-auto px-4 pb-8">
+<button class="w-full bg-primary text-on-primary py-3 rounded-xl font-label-md font-bold shadow-sm hover:opacity-90 transition-opacity">
+                Bắt đầu ôn tập
+            </button>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-1 md:ml-64 pb-24 md:pb-8">
+<!-- TopBar (Mobile & Desktop) -->
+<header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant px-margin-mobile md:px-margin-desktop py-4 flex justify-between items-center">
+<div class="flex items-center gap-4">
+<div class="md:hidden w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-sm" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<h2 class="text-headline-md font-bold text-primary">Kết quả của tôi</h2>
+</div>
+<div class="flex items-center gap-2 md:gap-4">
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-low rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<div class="h-8 w-8 rounded-full overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a student for a modern education portal, high-key studio lighting, clean background, ultra-detailed portrait photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDr7kDDNteZH5QGYZ_Uk6ySR3fhBqcgbJhV_mvRFap_F2Ddip7sRoUFBFEvTx8UGfptCugr8mlER0AOPItWMofFKc2g65gllyGiBK85_sbM-5Co-2ckINvYpVU4iqZ6To56D03oHqvnSmtbVQ_qdcmiZDWjSWXwL8-BObzrD-wre2HN7tvG2Fnz-vonsEI93VkbeC_KrP6xxC3Eykb5HjaeqRd-YqLw6ZcPtkgCXvsMrcog6cGKF8m-7rvYn1RrLtWmMWKpZNjtAUJA">
+</div>
+</div>
+</header>
+<div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop py-8">
+<!-- Summary Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-8">
+<!-- Main Score Card -->
+<div class="md:col-span-8 glass-card rounded-xl p-8 border border-outline-variant flex flex-col md:flex-row items-center gap-8 relative overflow-hidden">
+<div class="absolute -right-16 -top-16 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="relative w-48 h-48 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-surface-container-high" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-primary transition-all duration-1000" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-dasharray="552.9" stroke-dashoffset="110" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-display-lg font-bold text-primary">785</span>
+<span class="text-label-sm text-on-surface-variant">Dự đoán hiện tại</span>
+</div>
+</div>
+<div class="flex-1 space-y-6">
+<div>
+<h3 class="text-headline-md font-bold mb-1">Hiệu suất học tập</h3>
+<p class="text-body-md text-on-surface-variant">Bạn đã tiến bộ <span class="text-secondary font-bold">+45 điểm</span> so với tháng trước. Hãy duy trì phong độ này!</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-4 rounded-xl border border-outline-variant/30">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="headset">headset</span>
+<span class="text-label-sm font-bold uppercase tracking-wider">Listening</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="text-headline-md font-bold">410</span>
+<span class="text-label-sm text-on-surface-variant">/ 495</span>
+</div>
+<div class="w-full h-2 bg-surface-container-high rounded-full mt-2 overflow-hidden">
+<div class="h-full bg-primary rounded-full w-[82%]"></div>
+</div>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl border border-outline-variant/30">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="auto_stories">auto_stories</span>
+<span class="text-label-sm font-bold uppercase tracking-wider">Reading</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="text-headline-md font-bold">375</span>
+<span class="text-label-sm text-on-surface-variant">/ 495</span>
+</div>
+<div class="w-full h-2 bg-surface-container-high rounded-full mt-2 overflow-hidden">
+<div class="h-full bg-primary rounded-full w-[75%]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Stats Side Card -->
+<div class="md:col-span-4 grid grid-cols-1 gap-4">
+<div class="bg-primary-container/20 p-6 rounded-xl border border-primary/10 flex items-center justify-between">
+<div>
+<p class="text-label-sm text-on-primary-fixed-variant mb-1">Đề thi đã hoàn thành</p>
+<p class="text-headline-md font-bold text-primary">24</p>
+</div>
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="assignment_turned_in">assignment_turned_in</span>
+</div>
+</div>
+<div class="bg-secondary-container/20 p-6 rounded-xl border border-secondary/10 flex items-center justify-between">
+<div>
+<p class="text-label-sm text-on-secondary-container mb-1">Thời gian ôn luyện</p>
+<p class="text-headline-md font-bold text-secondary">86h 15m</p>
+</div>
+<div class="w-12 h-12 bg-secondary/10 rounded-full flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Chart Section -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-8">
+<div class="md:col-span-8 bg-surface-container-lowest border border-outline-variant rounded-xl p-8">
+<div class="flex justify-between items-center mb-8">
+<h3 class="text-headline-md font-bold">Xu hướng điểm số</h3>
+<div class="flex gap-2">
+<button class="px-4 py-1 text-label-sm border border-outline-variant rounded-full hover:bg-surface-container-low">Tháng</button>
+<button class="px-4 py-1 text-label-sm bg-primary text-on-primary rounded-full">Quý</button>
+</div>
+</div>
+<div class="h-64 flex items-end justify-between gap-4 relative">
+<!-- Chart Grid Lines -->
+<div class="absolute inset-0 flex flex-col justify-between pointer-events-none">
+<div class="border-b border-outline-variant/30 w-full h-0"></div>
+<div class="border-b border-outline-variant/30 w-full h-0"></div>
+<div class="border-b border-outline-variant/30 w-full h-0"></div>
+<div class="border-b border-outline-variant w-full h-0"></div>
+</div>
+<!-- Visualized Bars -->
+<div class="flex-1 group relative h-full flex flex-col justify-end">
+<div class="w-full bg-primary/20 rounded-t-lg chart-bar hover:bg-primary/40" style="height: 60%;"></div>
+<p class="text-label-sm text-center mt-2 text-on-surface-variant">Tháng 6</p>
+</div>
+<div class="flex-1 group relative h-full flex flex-col justify-end">
+<div class="w-full bg-primary/20 rounded-t-lg chart-bar hover:bg-primary/40" style="height: 65%;"></div>
+<p class="text-label-sm text-center mt-2 text-on-surface-variant">Tháng 7</p>
+</div>
+<div class="flex-1 group relative h-full flex flex-col justify-end">
+<div class="w-full bg-primary/20 rounded-t-lg chart-bar hover:bg-primary/40" style="height: 72%;"></div>
+<p class="text-label-sm text-center mt-2 text-on-surface-variant">Tháng 8</p>
+</div>
+<div class="flex-1 group relative h-full flex flex-col justify-end">
+<div class="w-full bg-primary/20 rounded-t-lg chart-bar hover:bg-primary/40" style="height: 70%;"></div>
+<p class="text-label-sm text-center mt-2 text-on-surface-variant">Tháng 9</p>
+</div>
+<div class="flex-1 group relative h-full flex flex-col justify-end">
+<div class="w-full bg-primary rounded-t-lg chart-bar" style="height: 85%;"></div>
+<p class="text-label-sm text-center mt-2 font-bold text-primary">Tháng 10</p>
+</div>
+</div>
+</div>
+<!-- Score Breakdown Chips -->
+<div class="md:col-span-4 space-y-4">
+<h3 class="text-headline-md font-bold mb-4">Chi tiết kỹ năng</h3>
+<div class="space-y-4">
+<div class="bg-surface-container-low p-5 rounded-xl border border-outline-variant">
+<div class="flex justify-between items-center mb-3">
+<span class="font-bold text-label-md">Nghe hiểu (Part 1-4)</span>
+<span class="text-secondary font-bold text-label-md">83%</span>
+</div>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-secondary/10 text-secondary text-label-sm rounded-full border border-secondary/20">Thành thạo</span>
+<span class="px-3 py-1 bg-primary/10 text-primary text-label-sm rounded-full border border-primary/20">Ổn định</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-5 rounded-xl border border-outline-variant">
+<div class="flex justify-between items-center mb-3">
+<span class="font-bold text-label-md">Đọc hiểu (Part 5-7)</span>
+<span class="text-tertiary font-bold text-label-md">71%</span>
+</div>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-tertiary/10 text-tertiary text-label-sm rounded-full border border-tertiary/20">Cần cải thiện</span>
+<span class="px-3 py-1 bg-outline-variant/20 text-on-surface-variant text-label-sm rounded-full border border-outline-variant">Trung bình</span>
+</div>
+</div>
+<div class="bg-primary/5 p-5 rounded-xl border border-primary/20">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="lightbulb">lightbulb</span>
+<div>
+<p class="text-label-md font-bold text-primary mb-1">Gợi ý từ AI</p>
+<p class="text-label-sm text-on-surface-variant leading-relaxed">Dành thêm 20 phút mỗi ngày luyện tập Part 7 để tăng khả năng đọc quét văn bản dài.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Tests Table -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+<div class="p-6 border-b border-outline-variant flex justify-between items-center">
+<h3 class="text-headline-md font-bold">Bài thi gần đây</h3>
+<button class="text-primary font-label-md hover:underline">Xem tất cả</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low text-label-sm text-on-surface-variant uppercase tracking-wider">
+<th class="px-6 py-4 font-bold">Tên bài thi</th>
+<th class="px-6 py-4 font-bold">Ngày hoàn thành</th>
+<th class="px-6 py-4 font-bold text-center">Listening</th>
+<th class="px-6 py-4 font-bold text-center">Reading</th>
+<th class="px-6 py-4 font-bold text-right">Tổng điểm</th>
+<th class="px-6 py-4 font-bold text-center">Hành động</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant">
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="history_edu">history_edu</span>
+</div>
+<span class="font-body-md font-bold">TOEIC Full Test #24</span>
+</div>
+</td>
+<td class="px-6 py-5 text-on-surface-variant">24/10/2023</td>
+<td class="px-6 py-5 text-center font-bold">410</td>
+<td class="px-6 py-5 text-center font-bold">375</td>
+<td class="px-6 py-5 text-right font-bold text-primary">785</td>
+<td class="px-6 py-5 text-center">
+<button class="text-primary hover:bg-primary/5 p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="history_edu">history_edu</span>
+</div>
+<span class="font-body-md font-bold">TOEIC Reading Part 7 Practice</span>
+</div>
+</td>
+<td class="px-6 py-5 text-on-surface-variant">22/10/2023</td>
+<td class="px-6 py-5 text-center text-on-surface-variant">--</td>
+<td class="px-6 py-5 text-center font-bold">360</td>
+<td class="px-6 py-5 text-right font-bold text-on-surface">360</td>
+<td class="px-6 py-5 text-center">
+<button class="text-primary hover:bg-primary/5 p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="history_edu">history_edu</span>
+</div>
+<span class="font-body-md font-bold">TOEIC Full Test #23</span>
+</div>
+</td>
+<td class="px-6 py-5 text-on-surface-variant">15/10/2023</td>
+<td class="px-6 py-5 text-center font-bold">395</td>
+<td class="px-6 py-5 text-center font-bold">345</td>
+<td class="px-6 py-5 text-right font-bold text-primary">740</td>
+<td class="px-6 py-5 text-center">
+<button class="text-primary hover:bg-primary/5 p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface-container-lowest shadow-[0_-4px_12px_rgba(0,0,0,0.05)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant tap-highlight-transparent transition-transform duration-100 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-sm text-[10px] mt-1">Tổng quan</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant tap-highlight-transparent transition-transform duration-100 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span class="font-label-sm text-[10px] mt-1">Luyện thi</span>
+</a>
+<!-- Active State: Tiến độ -->
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 tap-highlight-transparent transition-transform duration-100 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="query_stats" style="font-variation-settings: 'FILL' 1;">query_stats</span>
+<span class="font-label-sm text-[10px] mt-1">Tiến độ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant tap-highlight-transparent transition-transform duration-100 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+<span class="font-label-sm text-[10px] mt-1">Cá nhân</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant tap-highlight-transparent transition-transform duration-100 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-sm text-[10px] mt-1">Cài đặt</span>
+</a>
+</nav>
+<script>
+        // Micro-interactions for chart bars
+        document.querySelectorAll('.chart-bar').forEach(bar => {
+            bar.addEventListener('mouseenter', () => {
+                bar.classList.add('shadow-lg');
+            });
+            bar.addEventListener('mouseleave', () => {
+                bar.classList.remove('shadow-lg');
+            });
+        });
+
+        // Trigger chart animation on load
+        window.addEventListener('load', () => {
+            const bars = document.querySelectorAll('.chart-bar');
+            bars.forEach((bar, index) => {
+                const finalHeight = bar.style.height;
+                bar.style.height = '0%';
+                setTimeout(() => {
+                    bar.style.height = finalHeight;
+                }, 100 * index);
+            });
+        });
+    </script>
+</body></html>

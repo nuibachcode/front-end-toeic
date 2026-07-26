@@ -1,0 +1,392 @@
+<!DOCTYPE html><html class="light" lang="vi"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Cấu hình hệ thống AI - AeroTOEIC Manager</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid #DADCE0;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #c1c6d6;
+            border-radius: 10px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary": "#006e2c",
+                      "surface-container-highest": "#dfe3e8",
+                      "primary": "#005bbf",
+                      "inverse-surface": "#2d3135",
+                      "on-primary-fixed": "#001a41",
+                      "surface-container": "#ebeef4",
+                      "surface-container-low": "#f1f4fa",
+                      "surface": "#f7f9ff",
+                      "secondary-fixed-dim": "#6ddd81",
+                      "on-secondary-container": "#00722f",
+                      "on-error-container": "#93000a",
+                      "on-primary-fixed-variant": "#004493",
+                      "on-primary-container": "#ffffff",
+                      "on-tertiary-fixed": "#2e1500",
+                      "outline-variant": "#c1c6d6",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#6d3a00",
+                      "primary-fixed": "#d8e2ff",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-container": "#ffffff",
+                      "on-background": "#181c20",
+                      "tertiary": "#8f4d00",
+                      "error": "#ba1a1a",
+                      "on-secondary-fixed-variant": "#005320",
+                      "background": "#f7f9ff",
+                      "surface-container-high": "#e5e8ee",
+                      "surface-bright": "#f7f9ff",
+                      "tertiary-fixed-dim": "#ffb77b",
+                      "tertiary-fixed": "#ffdcc2",
+                      "surface-tint": "#005bc0",
+                      "on-primary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "on-surface": "#181c20",
+                      "on-secondary-fixed": "#002108",
+                      "on-error": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-dim": "#d7dae0",
+                      "surface-variant": "#dfe3e8",
+                      "secondary-fixed": "#89fa9b",
+                      "on-surface-variant": "#414754",
+                      "primary-fixed-dim": "#adc7ff",
+                      "inverse-on-surface": "#eef1f7",
+                      "tertiary-container": "#b36200",
+                      "secondary-container": "#86f898",
+                      "inverse-primary": "#adc7ff",
+                      "primary-container": "#1a73e8",
+                      "outline": "#727785"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "margin-mobile": "16px",
+                      "gutter": "24px",
+                      "container-max-width": "1280px",
+                      "margin-desktop": "40px"
+              },
+              "fontFamily": {
+                      "display-lg": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "label-md": ["Inter"],
+                      "body-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "headline-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-hidden h-screen flex">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low border-r border-outline-variant flex flex-col py-6 gap-2 z-50">
+<div class="px-6 mb-8">
+<h1 class="text-headline-md font-headline-md font-bold text-primary">AeroTOEIC AI</h1>
+</div>
+<nav class="flex-1 px-2 space-y-1">
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-variant rounded-full px-4 py-3 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-label-md font-label-md">Tổng quan</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-variant rounded-full px-4 py-3 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="text-label-md font-label-md">Quản lý người dùng</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-variant rounded-full px-4 py-3 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">database</span>
+<span class="text-label-md font-label-md">Ngân hàng câu hỏi</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-variant rounded-full px-4 py-3 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">fact_check</span>
+<span class="text-label-md font-label-md">Kiểm duyệt AI</span>
+</a>
+<!-- Active State for Configuration -->
+<a class="flex items-center gap-3 bg-primary-container text-on-primary-container rounded-full px-4 py-3 translate-x-1 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="text-label-md font-label-md">Cấu hình hệ thống</span>
+</a>
+</nav>
+<div class="px-4 mt-auto">
+<div class="bg-surface-container-high rounded-xl p-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary font-bold">AM</div>
+<div class="flex-1 overflow-hidden">
+<p class="text-label-md font-bold truncate">Alex Miller</p>
+<p class="text-label-sm text-on-surface-variant truncate">Mục tiêu: 850+</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-64 flex-1 flex flex-col h-full overflow-hidden">
+<!-- TopNavBar -->
+<header class="flex justify-between items-center w-full px-margin-desktop h-16 sticky top-0 bg-surface border-b border-outline-variant z-40">
+<div class="flex items-center gap-4">
+<h2 class="text-headline-md font-headline-md font-bold text-primary">Bảng điều khiển</h2>
+<div class="h-6 w-px bg-outline-variant"></div>
+<span class="text-on-surface-variant font-label-md">Cấu hình hệ thống AI</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant">search</span>
+<input class="bg-surface-container-low border border-outline-variant rounded-full pl-10 pr-4 py-2 text-label-md w-64 focus:border-primary-container focus:ring-1 focus:ring-primary-container outline-none transition-all" placeholder="Tìm kiếm tham số..." type="text">
+</div>
+<button class="hover:bg-surface-variant rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="hover:bg-surface-variant rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined">help</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden">
+<img alt="Manager avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa9mYiGAEXWM6wyAmmzFuCWm7iy5xQjwTWYH6Vlfoz9ChgPg3LCn23EBSixFV723Tu4IM69nXVpkxuXH6pCvccQRu97frFXIQF_FRHbKHslBk2uh0RYCuUvqsR34dyEt_wASXPMLnY7rHUp9nJBd7G_SLDZYZ6wXEtb5blpWhxypawkvlzMR1GV284O7vZWF8mTyykI6mIal4DjqyfhaCTwxlgiXA7O-w7uNs3It-dBTig9mdZwvAhGDl1RHkxoBKtOAcfK1J1w4fV">
+</div>
+</div>
+</header>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto custom-scrollbar p-margin-desktop">
+<!-- Performance Section -->
+<section class="grid grid-cols-12 gap-gutter mb-12">
+<div class="col-span-12 lg:col-span-4 bg-surface-container-lowest border border-outline-variant p-6 rounded-xl">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="text-label-md text-on-surface-variant">Độ chính xác AI</p>
+<h3 class="text-headline-md font-bold">98.4%</h3>
+</div>
+<span class="bg-secondary/10 text-secondary text-label-sm px-2 py-1 rounded-full">+1.2%</span>
+</div>
+<div class="h-16 flex items-end gap-1">
+<div class="flex-1 bg-primary/20 rounded-t h-3/4"></div>
+<div class="flex-1 bg-primary/20 rounded-t h-2/3"></div>
+<div class="flex-1 bg-primary/20 rounded-t h-4/5"></div>
+<div class="flex-1 bg-primary/40 rounded-t h-full"></div>
+<div class="flex-1 bg-primary/20 rounded-t h-3/4"></div>
+<div class="flex-1 bg-primary/30 rounded-t h-2/3"></div>
+<div class="flex-1 bg-primary/20 rounded-t h-5/6"></div>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-4 bg-surface-container-lowest border border-outline-variant p-6 rounded-xl">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="text-label-md text-on-surface-variant">Thời gian phản hồi TB</p>
+<h3 class="text-headline-md font-bold">240ms</h3>
+</div>
+<span class="bg-secondary/10 text-secondary text-label-sm px-2 py-1 rounded-full">-15ms</span>
+</div>
+<div class="h-16 flex items-end gap-1">
+<div class="flex-1 bg-tertiary/20 rounded-t h-2/3"></div>
+<div class="flex-1 bg-tertiary/20 rounded-t h-3/4"></div>
+<div class="flex-1 bg-tertiary/40 rounded-t h-1/2"></div>
+<div class="flex-1 bg-tertiary/20 rounded-t h-2/3"></div>
+<div class="flex-1 bg-tertiary/30 rounded-t h-3/4"></div>
+<div class="flex-1 bg-tertiary/20 rounded-t h-1/2"></div>
+<div class="flex-1 bg-tertiary/40 rounded-t h-1/3"></div>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-4 bg-surface-container-lowest border border-outline-variant p-6 rounded-xl relative overflow-hidden">
+<div class="relative z-10">
+<p class="text-label-md text-on-surface-variant">Trạng thái mô hình</p>
+<h3 class="text-headline-md font-bold text-secondary">Tối ưu</h3>
+<p class="text-label-sm text-on-surface-variant mt-2">v4.2.1-stable đang chạy</p>
+<button class="mt-4 text-primary font-label-md flex items-center gap-1 hover:underline">
+                            Xem nhật ký <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Configuration Grid -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Left Column -->
+<div class="col-span-12 lg:col-span-7 space-y-gutter">
+<!-- AI Generation Parameters -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8 shadow-sm">
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+<h4 class="text-headline-md font-bold">Tham số sinh câu hỏi</h4>
+</div>
+<div class="space-y-8">
+<div>
+<div class="flex justify-between items-center mb-4">
+<label class="text-label-md font-bold">Tần suất sinh câu hỏi</label>
+<span class="text-primary font-bold">45 câu/giờ</span>
+</div>
+<input class="w-full h-2 bg-surface-container rounded-lg appearance-none cursor-pointer accent-primary" max="100" min="10" type="range" value="45">
+<p class="text-label-sm text-on-surface-variant mt-2 italic">Điều chỉnh số lượng câu hỏi mới được tổng hợp mỗi giờ dựa trên số người dùng đồng thời.</p>
+</div>
+<div class="grid grid-cols-2 gap-gutter">
+<div>
+<label class="text-label-md font-bold block mb-2">Độ khó mặc định</label>
+<select class="w-full bg-surface border border-outline-variant rounded-lg p-3 text-body-md focus:ring-2 focus:ring-primary outline-none">
+<option>Cơ bản (400-600)</option>
+<option selected="">Nâng cao (600-850)</option>
+<option>Chuyên gia (850-990)</option>
+</select>
+</div>
+<div>
+<label class="text-label-md font-bold block mb-2">Tự động điều chỉnh</label>
+<div class="flex items-center gap-2 p-3 bg-surface border border-outline-variant rounded-lg">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<span class="text-body-md">Đã bật điều chỉnh động</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Level Difficulty Configuration -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8">
+<h4 class="text-label-md font-bold uppercase tracking-wider text-on-surface-variant mb-6">Ngưỡng độ khó theo cấp độ</h4>
+<div class="space-y-4">
+<div class="flex items-center gap-4 p-4 border border-outline-variant rounded-lg hover:border-primary transition-colors cursor-pointer">
+<div class="w-12 h-12 rounded bg-primary/10 flex items-center justify-center text-primary font-bold">L1</div>
+<div class="flex-1">
+<p class="text-label-md font-bold">Nền tảng</p>
+<p class="text-label-sm text-on-surface-variant">Từ vựng: thấp | Ngữ pháp: đơn giản</p>
+</div>
+<div class="flex items-center gap-2">
+<input class="w-16 border border-outline-variant rounded p-1 text-center" type="number" value="15">
+<span class="text-label-sm text-on-surface-variant">điểm</span>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 border border-primary bg-primary/5 rounded-lg">
+<div class="w-12 h-12 rounded bg-primary flex items-center justify-center text-white font-bold">L2</div>
+<div class="flex-1">
+<p class="text-label-md font-bold">Vận hành</p>
+<p class="text-label-sm text-on-surface-variant">Bối cảnh doanh nghiệp: trung bình</p>
+</div>
+<div class="flex items-center gap-2">
+<input class="w-16 border border-primary rounded p-1 text-center font-bold text-primary" type="number" value="45">
+<span class="text-label-sm text-on-surface-variant">điểm</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column -->
+<div class="col-span-12 lg:col-span-5 space-y-gutter">
+<!-- Chatbot Prompting -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8 flex flex-col h-full">
+<div class="flex justify-between items-center mb-6">
+<h4 class="text-headline-md font-bold">Cấu hình Chatbot</h4>
+<span class="text-label-sm bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full">Mô hình tùy chỉnh</span>
+</div>
+<div class="flex-1 space-y-6">
+<div>
+<label class="text-label-md font-bold block mb-2">Persona của Chatbot</label>
+<textarea class="w-full h-40 bg-surface border border-outline-variant rounded-lg p-4 text-body-md focus:border-primary outline-none custom-scrollbar resize-none" placeholder="Nhập hướng dẫn cho hệ thống...">Bạn là một gia sư TOEIC uy tín và khích lệ. Mục tiêu chính là cung cấp các giải thích ngôn ngữ chính xác đồng thời giảm bớt lo lắng cho học viên. Sử dụng thuật ngữ kinh doanh chuyên nghiệp. Tập trung vào các sắc thái ngữ pháp Part 5 &amp; 6...</textarea>
+</div>
+<div>
+<label class="text-label-md font-bold block mb-2">Phong cách phản hồi</label>
+<div class="flex gap-2">
+<button class="flex-1 py-2 px-4 border border-primary bg-primary-container text-white rounded-lg text-label-md font-bold">Gợi mở</button>
+<button class="flex-1 py-2 px-4 border border-outline-variant rounded-lg text-label-md text-on-surface-variant hover:border-primary transition-colors">Trực tiếp</button>
+<button class="flex-1 py-2 px-4 border border-outline-variant rounded-lg text-label-md text-on-surface-variant hover:border-primary transition-colors">Game hóa</button>
+</div>
+</div>
+<div class="p-4 bg-surface-container rounded-lg border-l-4 border-primary">
+<p class="text-label-sm font-bold text-primary mb-1">Gợi ý từ AI</p>
+<p class="text-body-md italic text-on-surface-variant">"Phương pháp 'Gợi mở' hiện đang giúp tăng 22% mức độ tương tác của học viên trong các mô-đun đọc hiểu Part 7."</p>
+</div>
+</div>
+</div>
+<!-- Scoring Rules -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8">
+<h4 class="text-label-md font-bold uppercase tracking-wider text-on-surface-variant mb-6">Quy tắc thuật toán chấm điểm</h4>
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<span class="text-body-md">Trọng số chính xác ngữ pháp</span>
+<span class="font-bold">0.65</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[65%]"></div>
+</div>
+<div class="flex items-center justify-between mt-4">
+<span class="text-body-md">Sự phù hợp ngữ cảnh</span>
+<span class="font-bold">0.35</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full overflow-hidden">
+<div class="bg-secondary h-full w-[35%]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Action Bar -->
+<div class="mt-12 flex justify-end gap-gutter pt-8 border-t border-outline-variant">
+<button class="px-8 py-3 rounded-lg border border-outline text-on-surface-variant font-label-md hover:bg-surface-container-low transition-colors">Hủy thay đổi</button>
+<button class="px-8 py-3 rounded-lg bg-primary text-white font-label-md shadow-md hover:bg-primary-container transition-all active:scale-[0.98]" id="save-btn">Lưu cấu hình AI</button>
+</div>
+</div>
+</main>
+<!-- Notification Toast -->
+<div class="fixed bottom-8 right-8 bg-inverse-surface text-inverse-on-surface px-6 py-4 rounded-xl shadow-xl flex items-center gap-3 transform translate-y-24 transition-transform duration-300 pointer-events-none z-[100]" id="toast">
+<span class="material-symbols-outlined text-secondary-fixed">check_circle</span>
+<p class="text-label-md">Cấu hình đã được cập nhật thành công.</p>
+</div>
+<script>
+        const deployBtn = document.getElementById('save-btn');
+        const toast = document.getElementById('toast');
+
+        deployBtn.addEventListener('click', () => {
+            const originalContent = deployBtn.innerHTML;
+            deployBtn.innerHTML = '<span class="material-symbols-outlined animate-spin">sync</span> Đang lưu...';
+            deployBtn.disabled = true;
+            
+            setTimeout(() => {
+                deployBtn.innerHTML = originalContent;
+                deployBtn.disabled = false;
+                
+                toast.classList.remove('translate-y-24');
+                toast.classList.add('translate-y-0');
+                
+                setTimeout(() => {
+                    toast.classList.add('translate-y-24');
+                    toast.classList.remove('translate-y-0');
+                }, 4000);
+            }, 1200);
+        });
+
+        const range = document.querySelector('input[type="range"]');
+        const valSpan = range.previousElementSibling.querySelector('.text-primary');
+        
+        range.addEventListener('input', (e) => {
+            valSpan.textContent = e.target.value + ' câu/giờ';
+        });
+    </script>
+</body></html>

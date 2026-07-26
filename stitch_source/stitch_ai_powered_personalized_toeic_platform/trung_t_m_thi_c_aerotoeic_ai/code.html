@@ -1,0 +1,400 @@
+<!DOCTYPE html><html class="light" lang="vi"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Trung tâm thi cử | AeroTOEIC AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#6ddd81",
+                    "on-secondary-fixed": "#002108",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb77b",
+                    "on-error": "#ffffff",
+                    "surface": "#f7f9ff",
+                    "on-primary-fixed-variant": "#004493",
+                    "on-primary-container": "#ffffff",
+                    "surface-container-high": "#e5e8ee",
+                    "on-surface": "#181c20",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#b36200",
+                    "surface-variant": "#dfe3e8",
+                    "surface-container": "#ebeef4",
+                    "secondary-container": "#86f898",
+                    "on-tertiary-fixed": "#2e1500",
+                    "secondary": "#006e2c",
+                    "on-background": "#181c20",
+                    "surface-container-low": "#f1f4fa",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c1c6d6",
+                    "outline": "#727785",
+                    "on-surface-variant": "#414754",
+                    "secondary-fixed": "#89fa9b",
+                    "on-tertiary-container": "#ffffff",
+                    "surface-dim": "#d7dae0",
+                    "inverse-on-surface": "#eef1f7",
+                    "inverse-surface": "#2d3135",
+                    "on-primary": "#ffffff",
+                    "primary-fixed-dim": "#adc7ff",
+                    "primary": "#005bbf",
+                    "tertiary": "#8f4d00",
+                    "surface-tint": "#005bc0",
+                    "on-tertiary-fixed-variant": "#6d3a00",
+                    "background": "#f7f9ff",
+                    "inverse-primary": "#adc7ff",
+                    "primary-fixed": "#d8e2ff",
+                    "surface-container-highest": "#dfe3e8",
+                    "on-primary-fixed": "#001a41",
+                    "on-secondary-fixed-variant": "#005320",
+                    "on-secondary-container": "#00722f",
+                    "primary-container": "#1a73e8",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#f7f9ff",
+                    "tertiary-fixed": "#ffdcc2",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "40px",
+                    "container-max-width": "1280px",
+                    "unit": "8px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "headline-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(218, 220, 224, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex">
+<!-- SideNavBar (Authority: Shared Components JSON) -->
+<aside class="hidden md:flex flex-col h-screen p-unit gap-2 bg-surface-container-low border-r border-outline-variant w-64 fixed left-0 top-0 overflow-y-auto">
+<div class="px-4 py-6 flex flex-col gap-2">
+<div class="flex items-center gap-3 mb-6">
+<div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+</div>
+<div>
+<h1 class="text-headline-md font-headline-md font-bold text-primary">AeroTOEIC AI</h1>
+<p class="text-label-sm text-on-surface-variant">Lộ trình cá nhân hóa</p>
+</div>
+</div>
+<nav class="flex flex-col gap-1">
+<!-- Dashboard -->
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-variant rounded-full transition-all duration-150 ease-in-out scale-95 hover:scale-100" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-md text-label-md">Bảng điều khiển</span>
+</a>
+<!-- Exam Center - ACTIVE -->
+<a class="flex items-center gap-3 px-4 py-3 bg-primary-container text-on-primary-container rounded-full transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">quiz</span>
+<span class="font-label-md text-label-md font-bold">Trung tâm thi</span>
+</a>
+<!-- Results -->
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-variant rounded-full transition-all duration-150 ease-in-out scale-95 hover:scale-100" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-label-md text-label-md">Kết quả</span>
+</a>
+<!-- Profile -->
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-variant rounded-full transition-all duration-150 ease-in-out scale-95 hover:scale-100" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md">Hồ sơ</span>
+</a>
+<!-- Settings -->
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-variant rounded-full transition-all duration-150 ease-in-out scale-95 hover:scale-100" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-md text-label-md">Cài đặt</span>
+</a>
+</nav>
+</div>
+<div class="mt-auto px-4 pb-6">
+<button class="w-full py-4 bg-primary text-on-primary rounded-xl font-bold flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">bolt</span>
+                Bắt đầu ôn tập
+            </button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-64 min-h-screen pb-24 md:pb-12">
+<!-- TopAppBar (Simulated as content header) -->
+<header class="sticky top-0 z-30 bg-surface-container-lowest/80 backdrop-blur-md border-b border-outline-variant px-margin-mobile md:px-margin-desktop py-4 flex justify-between items-center">
+<div>
+<h2 class="text-headline-md font-bold text-primary">Trung tâm thi cử</h2>
+<p class="text-label-md text-on-surface-variant">Chọn hình thức luyện tập phù hợp với mục tiêu của bạn</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex items-center bg-surface-container px-4 py-2 rounded-full border border-outline-variant">
+<span class="material-symbols-outlined text-outline mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-label-md w-48" placeholder="Tìm kiếm đề thi..." type="text">
+</div>
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:bg-surface-variant rounded-full">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-primary-fixed overflow-hidden border border-primary">
+<img class="w-full h-full object-cover" data-alt="A professional studio portrait of a young adult Vietnamese student, smiling confidently, wearing a clean white shirt. The lighting is bright and even, set against a minimalist light blue background that matches the corporate educational UI aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDA5QSjPGDqqRYYE9JGqpH5UIKj5lJsMjWCRUpxvmi507ldD9kQkH4Ics2LygZD6NxEVIAC8ZidWskoGvN2Q2xaoZHiYNA7HzoL826331J_uS5nZWMnkSxgpVd0OQstuPptezyDwfZpeSB1Emj7LcJDAwZJz_s9EdUrOlivEU8bU-tg0rUEq1zimGCnVDcn5n0sBIK3SENqci86H2LYKhKC33tQBhRZq2zVbMOG-nYlWp1LYfLo3a9hJxOZwuYRBoKGKbkI7tu0ZfAO">
+</div>
+</div>
+</header>
+<div class="px-margin-mobile md:px-margin-desktop py-8 max-w-container-max-width mx-auto">
+<!-- Category: Đề thi thử (Full Test) -->
+<section class="mb-12">
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined">history_edu</span>
+</div>
+<h3 class="text-headline-lg font-bold">Đề thi thử (Full Test)</h3>
+</div>
+<a class="text-primary font-bold text-label-md flex items-center gap-1 hover:underline" href="#">
+                        Xem tất cả <span class="material-symbols-outlined text-sm">chevron_right</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Full Test Card 1 -->
+<div class="glass-card rounded-xl p-6 flex flex-col hover:shadow-lg transition-all border-l-4 border-l-primary">
+<div class="flex justify-between items-start mb-4">
+<span class="px-3 py-1 rounded-full bg-primary-container/20 text-primary text-label-sm">ETS 2024</span>
+<span class="text-secondary font-bold text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-base">check_circle</span> Hoàn thành
+                            </span>
+</div>
+<h4 class="text-headline-md font-bold mb-2">Test 01 - Actual Test</h4>
+<div class="flex flex-wrap gap-4 mb-6 text-on-surface-variant text-label-md">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">timer</span> 120 phút
+                            </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">list_alt</span> 200 câu hỏi
+                            </div>
+</div>
+<div class="mt-auto pt-4 border-t border-outline-variant flex justify-between items-center">
+<div class="text-label-sm">
+<p class="text-on-surface-variant">Điểm cao nhất</p>
+<p class="font-bold text-primary">845 / 990</p>
+</div>
+<button class="px-6 py-2 bg-surface-container-highest text-primary font-bold rounded-full hover:bg-primary hover:text-on-primary transition-colors">Thi lại</button>
+</div>
+</div>
+<!-- Full Test Card 2 -->
+<div class="glass-card rounded-xl p-6 flex flex-col hover:shadow-lg transition-all">
+<div class="flex justify-between items-start mb-4">
+<span class="px-3 py-1 rounded-full bg-primary-container/20 text-primary text-label-sm">ETS 2024</span>
+<span class="text-tertiary font-bold text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-base">pending</span> Đang làm
+                            </span>
+</div>
+<h4 class="text-headline-md font-bold mb-2">Test 02 - Actual Test</h4>
+<div class="flex flex-wrap gap-4 mb-4 text-on-surface-variant text-label-md">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">timer</span> 120 phút
+                            </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">list_alt</span> 200 câu hỏi
+                            </div>
+</div>
+<div class="w-full bg-surface-container rounded-full h-2 mb-6">
+<div class="bg-primary h-2 rounded-full" style="width: 45%"></div>
+</div>
+<div class="mt-auto pt-4 border-t border-outline-variant flex justify-between items-center">
+<span class="text-label-sm text-on-surface-variant">Tiến độ: 90/200 câu</span>
+<button class="px-6 py-2 bg-primary text-on-primary font-bold rounded-full hover:opacity-90 transition-colors">Tiếp tục</button>
+</div>
+</div>
+<!-- Full Test Card 3 -->
+<div class="glass-card rounded-xl p-6 flex flex-col hover:shadow-lg transition-all border-l-4 border-l-outline-variant">
+<div class="flex justify-between items-start mb-4">
+<span class="px-3 py-1 rounded-full bg-primary-container/20 text-primary text-label-sm">Hacker v3</span>
+<span class="text-on-surface-variant text-label-sm">Chưa làm</span>
+</div>
+<h4 class="text-headline-md font-bold mb-2">Simulation Test 01</h4>
+<div class="flex flex-wrap gap-4 mb-6 text-on-surface-variant text-label-md">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">timer</span> 120 phút
+                            </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">list_alt</span> 200 câu hỏi
+                            </div>
+</div>
+<div class="mt-auto pt-4 border-t border-outline-variant">
+<button class="w-full py-2 border-2 border-primary text-primary font-bold rounded-full hover:bg-primary hover:text-on-primary transition-all">Bắt đầu thi</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Luyện tập theo Part (1-7) -->
+<section class="mb-12">
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-secondary-container/30 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">category</span>
+</div>
+<h3 class="text-headline-lg font-bold">Luyện tập theo Part (1-7)</h3>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4">
+<!-- Part Mini Cards -->
+<button class="group p-4 bg-surface-container-lowest border border-outline-variant rounded-xl flex flex-col items-center justify-center hover:border-primary hover:bg-primary-container/5 transition-all">
+<span class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center font-bold text-primary group-hover:bg-primary group-hover:text-on-primary mb-2 transition-colors">1</span>
+<span class="text-label-sm font-bold">Mô tả ảnh</span>
+</button>
+<button class="group p-4 bg-surface-container-lowest border border-outline-variant rounded-xl flex flex-col items-center justify-center hover:border-primary hover:bg-primary-container/5 transition-all">
+<span class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center font-bold text-primary group-hover:bg-primary group-hover:text-on-primary mb-2 transition-colors">2</span>
+<span class="text-label-sm font-bold">Hỏi - Đáp</span>
+</button>
+<button class="group p-4 bg-surface-container-lowest border border-outline-variant rounded-xl flex flex-col items-center justify-center hover:border-primary hover:bg-primary-container/5 transition-all">
+<span class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center font-bold text-primary group-hover:bg-primary group-hover:text-on-primary mb-2 transition-colors">3</span>
+<span class="text-label-sm font-bold">Hội thoại</span>
+</button>
+<button class="group p-4 bg-surface-container-lowest border border-outline-variant rounded-xl flex flex-col items-center justify-center hover:border-primary hover:bg-primary-container/5 transition-all">
+<span class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center font-bold text-primary group-hover:bg-primary group-hover:text-on-primary mb-2 transition-colors">4</span>
+<span class="text-label-sm font-bold">Bài nói</span>
+</button>
+<button class="group p-4 bg-primary-container text-on-primary-container rounded-xl flex flex-col items-center justify-center transition-all shadow-md">
+<span class="w-10 h-10 rounded-full bg-on-primary-container flex items-center justify-center font-bold text-primary mb-2">5</span>
+<span class="text-label-sm font-bold">Điền từ</span>
+</button>
+<button class="group p-4 bg-surface-container-lowest border border-outline-variant rounded-xl flex flex-col items-center justify-center hover:border-primary hover:bg-primary-container/5 transition-all">
+<span class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center font-bold text-primary group-hover:bg-primary group-hover:text-on-primary mb-2 transition-colors">6</span>
+<span class="text-label-sm font-bold">Đoạn văn</span>
+</button>
+<button class="group p-4 bg-surface-container-lowest border border-outline-variant rounded-xl flex flex-col items-center justify-center hover:border-primary hover:bg-primary-container/5 transition-all">
+<span class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center font-bold text-primary group-hover:bg-primary group-hover:text-on-primary mb-2 transition-colors">7</span>
+<span class="text-label-sm font-bold">Đọc hiểu</span>
+</button>
+</div>
+</section>
+<!-- Category: Luyện tập theo chủ điểm -->
+<section>
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-tertiary-container/20 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<h3 class="text-headline-lg font-bold">Luyện tập theo chủ điểm (AI Focus)</h3>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Topic Card 1 -->
+<div class="glass-card flex overflow-hidden rounded-2xl group cursor-pointer hover:border-primary">
+<div class="w-32 bg-surface-container-high flex items-center justify-center relative overflow-hidden">
+<span class="material-symbols-outlined text-4xl text-primary z-10">menu_book</span>
+<div class="absolute inset-0 opacity-10 group-hover:scale-110 transition-transform duration-500" data-alt="A macro photography shot of an open vintage dictionary with a shallow depth of field, focusing on complex English words. The warm, scholarly lighting and professional detail enhance the educational theme of vocabulary study." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAQTKrM8NJOOzF12n6N-iIdxbnT9VWzuUYolQiby_rT9LQeVeUwj26Cy406ChVIv0YAsyWVZD4FY513kfRpwBp8DE5s9oE0NAVhEhxcmGUyw9v92GmIh1LX3erwkCAVOM4ykamKvcDqDlGdCJTiud3EZ1I-pesQzhhXMtQmDcg1H23VPmv_oxhdDDkW6Oatm-qJh6eCV78vnqEI62_PrzFXkJIrxNn-HTjoXtQxj-ALinqoc1qHtGc_fgPU9GUiMRuje5NMlZu5oGjz')"></div>
+</div>
+<div class="flex-1 p-6">
+<div class="flex justify-between items-center mb-2">
+<h5 class="text-headline-md font-bold">Từ vựng Công sở</h5>
+<span class="bg-secondary/10 text-secondary px-2 py-1 rounded text-label-sm">Độ khó: 2/5</span>
+</div>
+<p class="text-body-md text-on-surface-variant mb-4">Hệ thống 500 từ vựng cốt lõi thường xuyên xuất hiện trong TOEIC Part 5 &amp; 6.</p>
+<div class="flex items-center gap-4 text-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">psychology</span> 15 bài học</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">task_alt</span> 120 bài tập</span>
+</div>
+</div>
+</div>
+<!-- Topic Card 2 -->
+<div class="glass-card flex overflow-hidden rounded-2xl group cursor-pointer hover:border-primary">
+<div class="w-32 bg-surface-container-high flex items-center justify-center relative overflow-hidden">
+<span class="material-symbols-outlined text-4xl text-tertiary z-10">translate</span>
+<div class="absolute inset-0 opacity-10 group-hover:scale-110 transition-transform duration-500" data-alt="A sleek, modern desk setup with a tablet showing grammatical diagrams and structured flowcharts. Minimalist office supplies and a soft morning light filtering through a window create a focused and calm studying environment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAFKSRxEsaYHitgvpDGyOp46yIS40Rr80Hm6FhYyc9dTsRQvojyObzA2UIZFh89moonp_r-WBZwaJLHqSU8H0Vj5Bc9PCDwwMPQw9vkwRx05b-rrIlWQ6hmHkQrGxtYXEmsuAJFNilJpRsOGaCsvTsqIVsPuVoFLUPy0IetgWy8ztjYJVTazuM2TNv_64Wt31Bgki8QQs1cA4j8sXV4dyuk-f0BZNOs3reLNad_HqDvB8q66pVGp0X1tT7mNw0FXEE4SzPzGyfBs0nP')"></div>
+</div>
+<div class="flex-1 p-6">
+<div class="flex justify-between items-center mb-2">
+<h5 class="text-headline-md font-bold">Ngữ pháp Nâng cao</h5>
+<span class="bg-error/10 text-error px-2 py-1 rounded text-label-sm">Độ khó: 4/5</span>
+</div>
+<p class="text-body-md text-on-surface-variant mb-4">Chuyên sâu về cấu trúc đảo ngữ, mệnh đề quan hệ và các thì phức hợp.</p>
+<div class="flex items-center gap-4 text-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">psychology</span> 10 bài học</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-base">task_alt</span> 85 bài tập</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- BottomNavBar (Shared Components JSON - Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface-container-lowest shadow-[0_-4px_12px_rgba(0,0,0,0.05)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant py-1" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-label-sm">Tổng quan</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">history_edu</span>
+<span class="text-label-sm">Luyện thi</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant py-1" href="#">
+<span class="material-symbols-outlined">query_stats</span>
+<span class="text-label-sm">Tiến độ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant py-1" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-label-sm">Cá nhân</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant py-1" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-label-sm">Cài đặt</span>
+</a>
+</nav>
+<script>
+        // Micro-interactions
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Theme toggle simulation (Optional logic if needed)
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (prefersDark) {
+            // document.documentElement.classList.add('dark');
+        }
+    </script>
+</body></html>

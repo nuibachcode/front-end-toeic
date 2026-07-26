@@ -1,0 +1,313 @@
+<!DOCTYPE html><html class="light" lang="vi" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#ffb77b",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#ffffff",
+                    "background": "#f7f9ff",
+                    "surface-dim": "#d7dae0",
+                    "surface-bright": "#f7f9ff",
+                    "surface-tint": "#005bc0",
+                    "secondary-container": "#86f898",
+                    "outline": "#727785",
+                    "surface": "#f7f9ff",
+                    "secondary-fixed": "#89fa9b",
+                    "on-tertiary-fixed": "#2e1500",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#c1c6d6",
+                    "primary-fixed-dim": "#adc7ff",
+                    "secondary": "#006e2c",
+                    "error": "#ba1a1a",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#ffdcc2",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#6d3a00",
+                    "secondary-fixed-dim": "#6ddd81",
+                    "on-secondary-fixed-variant": "#005320",
+                    "primary-container": "#1a73e8",
+                    "primary-fixed": "#d8e2ff",
+                    "surface-container": "#ebeef4",
+                    "error-container": "#ffdad6",
+                    "inverse-on-surface": "#eef1f7",
+                    "on-secondary-fixed": "#002108",
+                    "surface-variant": "#dfe3e8",
+                    "on-secondary-container": "#00722f",
+                    "on-primary-fixed-variant": "#004493",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#dfe3e8",
+                    "on-primary-container": "#ffffff",
+                    "inverse-surface": "#2d3135",
+                    "surface-container-low": "#f1f4fa",
+                    "on-surface-variant": "#414754",
+                    "tertiary": "#8f4d00",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#adc7ff",
+                    "primary": "#005bbf",
+                    "on-surface": "#181c20",
+                    "tertiary-container": "#b36200",
+                    "surface-container-high": "#e5e8ee",
+                    "on-background": "#181c20",
+                    "on-primary-fixed": "#001a41"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "container-max-width": "1280px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "margin-desktop": "40px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    }catch(_e){}</script></head><body class="bg-background text-on-background min-h-screen">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-surface-container-low border-b border-outline-variant dark:border-outline flex justify-between items-center w-full px-margin-desktop h-16 max-w-container-max-width mx-auto fixed top-0 left-0 right-0 z-50">
+<div class="flex items-center gap-8">
+<span class="text-headline-md font-headline-md font-bold text-primary dark:text-inverse-primary">AeroTOEIC AI</span>
+<div class="hidden md:flex gap-6">
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary transition-colors text-label-md font-label-md py-5" href="#">Tính năng</a>
+
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-inverse-primary transition-colors text-label-md font-label-md py-5" href="#">Về chúng tôi</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant font-label-md px-4 py-2 hover:text-primary transition-colors active:scale-[0.98]">Đăng nhập</button>
+<button class="bg-primary text-on-primary font-label-md px-6 py-2 rounded-full hover:shadow-lg transition-all active:scale-[0.98]">Đăng ký</button>
+</div>
+</nav>
+<main class="pt-16">
+<!-- Hero Section -->
+
+<!-- Features Bento Grid -->
+<section class="py-24 bg-surface-container-lowest">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="text-center mb-16 space-y-4">
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Được thiết kế cho Sự chính xác</h2>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-2xl mx-auto">
+                        Chúng tôi phân tích cấu trúc bài thi TOEIC thành các thành phần ngôn ngữ cốt lõi để mang lại phương pháp cải thiện điểm số một cách khoa học.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Feature 1 -->
+<div class="bg-white p-8 rounded-xl border border-outline-variant hover:shadow-md transition-shadow flex flex-col gap-4">
+<div class="w-12 h-12 bg-primary/10 text-primary rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface">Bao phủ 7 phần TOEIC</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">
+                            Các mô-đun luyện tập toàn diện bao gồm Nghe (Phần 1-4) và Đọc (Phần 5-7) với hơn 5.000 câu hỏi sát với thực tế.
+                        </p>
+</div>
+<!-- Feature 2 -->
+<div class="bg-white p-8 rounded-xl border border-outline-variant hover:shadow-md transition-shadow flex flex-col gap-4">
+<div class="w-12 h-12 bg-secondary-container/20 text-on-secondary-container rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">insights</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface">Theo dõi tiến độ bằng AI</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">
+                            Phân tích dữ liệu theo thời gian thực trực quan hóa lộ trình điểm số và chỉ ra các lỗ hổng ngữ pháp hoặc từ vựng cụ thể.
+                        </p>
+</div>
+<!-- Feature 3 -->
+<div class="bg-white p-8 rounded-xl border border-outline-variant hover:shadow-md transition-shadow flex flex-col gap-4">
+<div class="w-12 h-12 bg-tertiary-fixed-dim/20 text-tertiary rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">smart_toy</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface">Gia sư AI 24/7</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">
+                            Không bao giờ bị tắc nghẽn. Gia sư AI của chúng tôi cung cấp giải thích tức thì, phù hợp ngữ cảnh cho mọi câu trả lời sai, bất kể ngày hay đêm.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="py-20 bg-primary text-on-primary">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+<div class="space-y-2">
+<div class="text-display-lg font-display-lg">185+</div>
+<div class="text-label-md font-label-md opacity-80 uppercase tracking-widest">Điểm tăng trung bình</div>
+</div>
+<div class="space-y-2">
+<div class="text-display-lg font-display-lg">24/7</div>
+<div class="text-label-md font-label-md opacity-80 uppercase tracking-widest">AI Sẵn sàng</div>
+</div>
+<div class="space-y-2">
+<div class="text-display-lg font-display-lg">98%</div>
+<div class="text-label-md font-label-md opacity-80 uppercase tracking-widest">Tỉ lệ thành công</div>
+</div>
+<div class="space-y-2">
+<div class="text-display-lg font-display-lg">12ms</div>
+<div class="text-label-md font-label-md opacity-80 uppercase tracking-widest">Thời gian phản hồi AI</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Detailed Feature Showcases -->
+<section class="py-32 bg-background overflow-hidden">
+<div class="max-w-container-max-width mx-auto px-margin-desktop flex flex-col gap-32">
+<!-- AI Feedback Showcase -->
+<div class="flex flex-col md:flex-row gap-16 items-center">
+<div class="w-full md:w-1/2 order-2 md:order-1">
+<div class="relative p-8 bg-white border border-outline-variant rounded-2xl shadow-xl">
+<div class="flex items-center gap-4 mb-6 pb-6 border-b border-outline-variant">
+<div class="w-10 h-10 bg-primary-container rounded-full flex items-center justify-center text-white">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<div>
+<div class="text-label-md font-bold">Phân tích AI</div>
+<div class="text-label-sm text-on-surface-variant">Phản hồi cho Câu hỏi #42</div>
+</div>
+</div>
+<div class="space-y-4">
+<div class="p-4 bg-error-container/10 border border-error/20 rounded-lg text-body-md text-error flex gap-3">
+<span class="material-symbols-outlined">close</span>
+<span class="">"The manager has <b>discussing</b> the plan."</span>
+</div>
+<div class="p-4 bg-primary-container/10 border border-primary/20 rounded-lg text-body-md text-on-primary-container flex gap-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+<div class="">
+<div class="font-bold mb-1">Gợi ý:</div>
+                                        Trợ động từ 'has' yêu cầu quá khứ phân từ 'discussed' cho thì hiện tại hoàn thành. 'Discussing' sẽ cần động từ 'is' cho thì hiện tại tiếp diễn.
+                                    </div>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 order-1 md:order-2 space-y-6">
+<h3 class="text-headline-lg font-headline-lg text-on-surface">Học tập từ các lỗi sai nhỏ nhất</h3>
+<p class="text-body-lg font-body-lg text-on-surface-variant">
+                            AI của chúng tôi không chỉ báo lỗi. Nó giải thích quy tắc ngữ pháp nền tảng trong chính ngữ cảnh lỗi sai bạn vừa mắc phải, đảm bảo bạn không bao giờ lặp lại lỗi đó nữa.
+                        </p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-body-md">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+                                Thông tin ngữ pháp cá nhân hóa
+                            </li>
+<li class="flex items-center gap-3 text-body-md">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+                                Phân tích ngữ nghĩa lỗi đọc hiểu
+                            </li>
+<li class="flex items-center gap-3 text-body-md">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+                                Hướng dẫn ngữ âm cho phần nghe
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-24 bg-white border-t border-outline-variant">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="bg-surface-container-low rounded-[40px] p-12 md:p-24 text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 p-8 opacity-5">
+<span class="material-symbols-outlined text-[200px]">school</span>
+</div>
+<div class="relative z-10 space-y-8">
+<h2 class="text-display-lg font-display-lg text-on-surface">Sẵn sàng đạt được mục tiêu?</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-xl mx-auto">
+                            Gia nhập cùng hàng ngàn học viên đang sử dụng AeroTOEIC AI để bứt phá trong sự nghiệp và các cơ hội học tập.
+                        </p>
+<div class="flex flex-col md:flex-row justify-center gap-4">
+<button class="bg-primary text-on-primary font-label-md px-10 py-5 rounded-full text-lg hover:scale-105 transition-all shadow-lg active:opacity-90">Bắt đầu thi thử miễn phí</button>
+<button class="bg-white border border-outline-variant text-on-surface font-label-md px-10 py-5 rounded-full text-lg hover:bg-surface-container-high transition-all">Đăng ký xem Demo</button>
+</div>
+<p class="text-label-md font-label-md text-on-surface-variant opacity-70">Không yêu cầu thẻ tín dụng. Truy cập ngay lập tức.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface py-16 border-t border-outline-variant">
+<div class="max-w-container-max-width mx-auto px-margin-desktop grid md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1 space-y-6">
+<span class="text-headline-md font-headline-md font-bold text-primary">AeroTOEIC AI</span>
+<p class="text-body-md text-on-surface-variant">Nền tảng luyện thi TOEIC ứng dụng AI tiên tiến nhất thế giới.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary/10 transition-colors" href="#">
+<img alt="Facebook" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXh-t1war_E5BQKU5qXqPCmQRMEq8hedwLlyjgree9UwYRaN9vcN75RKql2OWDO4o9tfpUOakAkeAKojjvOyXgqIOAolhCSYCIOKu6g3ZyU8dmM_7GS-Qyb5m2YH8gyhOpDColqArn0dNP3M2_qQlRv7kxFlP0ikCLW3VxN6Ij-o7s4ePF6sb5LXlSzudgmAi3-JJ4zIusvpcKxU38OuFdk-7AJdcmEpmrYDjSuDXt9kyJxNaJncqs3E7EM6YRqRSCKFWJ09sqat7K">
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary/10 transition-colors" href="#">
+<img alt="Twitter" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqvxEvdsbmoXn8M1zh5ElCn_ooTSZtj7Pu_HVbwAZYCz1dMwaEMrzmm8fiV5aMSCh0X3M513QHLwQ42vzebsFlGPeXNrRmCfsOsq4MeFEhDLF5jFESTFPs_yjGTICD1HyEIbqBw_dw2WusP-4Z9ui3V6y4Tjw9hZp9YPgGe3ZTm1ZMFQ8EL1PN1MjoR-QLsoeoOMP2MykA-01w3Ffo1zRjsVLfqW_8yYg1Oi0QHT0bGH0ZnMm2Y2yT3jpTZZKwKrwTd2cd7xBiRI8n">
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary/10 transition-colors" href="#">
+<img alt="LinkedIn" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo2t0qsWHFn5zZCDsEwNp0rYvMORn-RmQCE-HfnCMXbBKspA2zp6My3VF4O9a_oAoDOFDlXj1m18OtJI3Hjqi_3a1P03YF57T4sLGUJcBXHFETDUQYZPXjGMFKjhpVZFwIxj-diJfPTTD9PUFZux6rkpIrEfTMJ4GzFt5cFEarzlYyqorZErKpPIJQWZFfFXnRzRZnJatbJw5-66L9PzkvZxLqQQkeDXIz3yLtf4JNdFT9-qwS-xl3ZsorxwnLOtpNUYz7aSewSY3A">
+</a>
+</div>
+</div>
+<div class="">
+<h4 class="font-bold mb-6 text-on-surface">Sản phẩm</h4>
+<ul class="space-y-4 text-body-md text-on-surface-variant">
+<li class=""><a class="hover:text-primary transition-colors" href="#">Bài thi thử</a></li>
+<li class=""><br></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Bộ từ vựng</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Bảng giá</a></li>
+</ul>
+</div>
+<div class="">
+<h4 class="font-bold mb-6 text-on-surface">Tài nguyên</h4>
+<ul class="space-y-4 text-body-md text-on-surface-variant">
+<li class=""><a class="hover:text-primary transition-colors" href="#">Cẩm nang TOEIC 2024</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Blog</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Câu chuyện thành công</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Trung tâm hỗ trợ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-on-surface">Pháp lý</h4>
+<ul class="space-y-4 text-body-md text-on-surface-variant">
+<li class=""><a class="hover:text-primary transition-colors" href="#">Chính sách bảo mật</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Điều khoản dịch vụ</a></li>
+<li class=""><a class="hover:text-primary transition-colors" href="#">Chính sách Cookie</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-container-max-width mx-auto px-margin-desktop pt-12 mt-12 border-t border-outline-variant text-center text-label-md text-on-surface-variant opacity-60">
+            © 2024 AeroTOEIC AI. Bản quyền đã được bảo lưu.
+        </div>
+</footer>
+<script class="">
+        // Micro-interactions and scroll effects
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+
+        // Simple animation for chips on hover
+        document.querySelectorAll('.bg-white.p</script></body></html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html><html class="light" lang="vi" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Đăng nhập | AeroTOEIC AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#6ddd81",
+                    "on-secondary-fixed": "#002108",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb77b",
+                    "on-error": "#ffffff",
+                    "surface": "#f7f9ff",
+                    "on-primary-fixed-variant": "#004493",
+                    "on-primary-container": "#ffffff",
+                    "surface-container-high": "#e5e8ee",
+                    "on-surface": "#181c20",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#b36200",
+                    "surface-variant": "#dfe3e8",
+                    "surface-container": "#ebeef4",
+                    "secondary-container": "#86f898",
+                    "on-tertiary-fixed": "#2e1500",
+                    "secondary": "#006e2c",
+                    "on-background": "#181c20",
+                    "surface-container-low": "#f1f4fa",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c1c6d6",
+                    "outline": "#727785",
+                    "on-surface-variant": "#414754",
+                    "secondary-fixed": "#89fa9b",
+                    "on-tertiary-container": "#ffffff",
+                    "surface-dim": "#d7dae0",
+                    "inverse-on-surface": "#eef1f7",
+                    "inverse-surface": "#2d3135",
+                    "on-primary": "#ffffff",
+                    "primary-fixed-dim": "#adc7ff",
+                    "primary": "#005bbf",
+                    "tertiary": "#8f4d00",
+                    "surface-tint": "#005bc0",
+                    "on-tertiary-fixed-variant": "#6d3a00",
+                    "background": "#f7f9ff",
+                    "inverse-primary": "#adc7ff",
+                    "primary-fixed": "#d8e2ff",
+                    "surface-container-highest": "#dfe3e8",
+                    "on-primary-fixed": "#001a41",
+                    "on-secondary-fixed-variant": "#005320",
+                    "on-secondary-container": "#00722f",
+                    "primary-container": "#1a73e8",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#f7f9ff",
+                    "tertiary-fixed": "#ffdcc2",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "40px",
+                    "container-max-width": "1280px",
+                    "unit": "8px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "headline-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(218, 220, 224, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex items-center justify-center p-4">
+<!-- Subtle Animated Background -->
+<div class="fixed inset-0 z-[-1] overflow-hidden">
+</div>
+<!-- Login Container -->
+<main class="w-full max-w-[440px] flex flex-col gap-8 animate-in fade-in slide-in-from-bottom-4 duration-700">
+<!-- Header / Logo Area -->
+<header class="flex flex-col items-center text-center gap-2">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-on-primary text-3xl" data-icon="school">school</span>
+</div>
+<h1 class="text-headline-md font-headline-md text-primary tracking-tight">AeroTOEIC AI</h1>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Học thông minh hơn, đạt điểm cao hơn</p>
+</header>
+<!-- Auth Card -->
+<section class="glass-card rounded-xl p-8 shadow-sm">
+<div class="mb-8">
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Đăng nhập</h2>
+<p class="text-label-md font-label-md text-on-surface-variant mt-1">Chào mừng bạn quay trở lại với hành trình chinh phục TOEIC.</p>
+</div>
+<form class="space-y-6" onsubmit="event.preventDefault();"><!-- Role Selection -->
+<div class="space-y-2">
+
+<div class="grid grid-cols-2 gap-3">
+
+
+</div>
+</div>
+<!-- Email Field -->
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant block" for="email">Email</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-xl" data-icon="mail">mail</span>
+<input class="w-full pl-10 pr-4 py-3 bg-surface-container-lowest border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all font-body-md text-body-md" id="email" placeholder="example@gmail.com" type="email">
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface-variant" for="password">Mật khẩu</label>
+<a class="text-label-sm font-label-sm text-primary hover:underline" href="#">Quên mật khẩu?</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-xl" data-icon="lock">lock</span>
+<input class="w-full pl-10 pr-12 py-3 bg-surface-container-lowest border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all font-body-md text-body-md" id="password" placeholder="••••••••" type="password">
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-xl" data-icon="visibility">visibility</span>
+</button>
+</div>
+</div>
+<!-- Remember Me -->
+<div class="flex items-center gap-2">
+<input class="w-4 h-4 text-primary bg-surface-container-lowest border-outline-variant rounded focus:ring-primary transition-all cursor-pointer" id="remember" type="checkbox">
+<label class="text-label-md font-label-md text-on-surface-variant cursor-pointer select-none" for="remember">Ghi nhớ đăng nhập</label>
+</div>
+<!-- Action Button -->
+<button class="w-full bg-primary hover:bg-primary-container text-on-primary py-4 rounded-lg font-label-md text-label-md shadow-md hover:shadow-lg transition-all active:scale-[0.98] flex items-center justify-center gap-2" type="submit">
+                    Đăng nhập
+                    <span class="material-symbols-outlined text-lg" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</form>
+<!-- Divider -->
+<div class="relative my-8">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-outline-variant"></div>
+</div>
+<div class="relative flex justify-center text-label-sm uppercase">
+<span class="bg-white px-4 text-on-surface-variant">Hoặc tiếp tục với</span>
+</div>
+</div>
+<!-- Social Logins -->
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-2 py-3 px-4 border border-outline-variant rounded-lg hover:bg-surface-container-low transition-colors font-label-md text-label-md text-on-surface">
+<div class="w-5 h-5" data-alt="Official Google logo with vibrant colors and minimalist vector aesthetic on a transparent background, high resolution corporate style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAEsuy9qhCuZegF0s-ernryTpZwy9No_ZXEisrHTBP6bRAFBE2XZEFzMLfYZjJEmIvOZQJJWkWDK86ws6s50Z__p2scETn7FFx_0AlWenqy1KaQFMHIlId3LcUz417UUylETstcmLedcrZtvFxDYrCL_pJAjvRitMQDfQVMKjt0HwMijx8lmf59F66oqRje-231Gcqzis-7NiGj5cei7FX8-odm-GKNA8DFW7TVjQMJjYRx-b5CaPaateYKl54Adzudv9wqfAbkKook')"></div>
+                    Google
+                </button>
+<button class="flex items-center justify-center gap-2 py-3 px-4 border border-outline-variant rounded-lg hover:bg-surface-container-low transition-colors font-label-md text-label-md text-on-surface">
+<div class="w-5 h-5" data-alt="Official Facebook icon logo with clean blue brand colors, professional social media icon for login buttons, minimalist digital vector." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBObTuqvn8yiKAqJeEP7kWiVFbI3EKMy3aOBhx22zC6xttzBTUBdb8rr5pC5poS8X777-YStFIzjb4C0I1pIVjWfWH_iMr5uONbxTibr0bS1JXuwxtvjGJfmp0U54ERTJv9UsVfmYFFc-dCjbhkoLaYNFAUDi_QNo0v-nQ4y5qEqXxgoCAjWLnBwh3ddW-yKNcq3qnGUqPvUxFmUP5jUKdc5h7mAO1W4Af6jLyaVTsOVc3iNJ0KEiOGRZGcYeOka82k3yQCXAu8l_XU')"></div>
+                    Facebook
+                </button>
+</div>
+</section>
+<!-- Footer Links -->
+<footer class="text-center">
+<p class="text-body-md font-body-md text-on-surface-variant">
+                Bạn chưa có tài khoản? 
+                <a class="text-primary font-bold hover:underline ml-1" href="#">Đăng ký ngay</a>
+</p>
+</footer>
+</main>
+<!-- Side Graphic (Desktop only) -->
+<script>
+        // Simple micro-interaction for password visibility
+        document.querySelector('button[type="button"]')?.addEventListener('click', function() {
+            const input = document.getElementById('password');
+            const icon = this.querySelector('.material-symbols-outlined');
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.textContent = 'visibility_off';
+            } else {
+                input.type = 'password';
+                icon.textContent = 'visibility';
+            }
+        });
+
+        // Add focus effects to containers
+        const inputs = document.querySelectorAll('input');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.classList.add('scale-[1.01]');
+            });
+            input.addEventListener('blur', () => {
+                input.parentElement.classList.remove('scale-[1.01]');
+            });
+        });
+    </script>
+</body></html>
